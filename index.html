@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ryo Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>RYO.</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#project">Project</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+
+<section class="hero">
+
+
+<div class="hero-text">
+
+
+<p class="tag">
+WELCOME TO MY WORLD
+</p>
+
+
+<h1>
+
+Game Dev
+<br>
+
+<span>
+&
+Creative
+</span>
+
+Engineer
+
+</h1>
+
+
+<p>
+
+Creating games, apps, 3D worlds,
+and smart IoT systems.
+
+</p>
+
+
+<button onclick="scrollProject()">
+Explore Project
+</button>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Specialization</h3>
+
+<p>Unity / C#</p>
+<p>Android / Kotlin</p>
+<p>3D Design</p>
+<p>IoT</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="about">
+
+
+<h2>About Me</h2>
+
+<p>
+
+I am a developer who creates interactive
+digital experiences through game development,
+mobile applications, 3D visualization,
+and intelligent IoT systems.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section id="skills">
+
+
+<h2>Skills</h2>
+
+
+<div class="projects">
+
+
+<div class="box skill-card"
+onclick="openGallery('game')">
+
+<h3>Game Development</h3>
+
+<p>
+Unity • C#
+</p>
+
+</div>
+
+
+ 
+<div class="box skill-card"
+onclick="openGallery('android')">
+
+<h3>Android App</h3>
+
+<p>
+Kotlin
+</p>
+
+</div>
+
+
+
+
+<div class="box skill-card"
+onclick="openGallery('3d')">
+
+<h3>3D Design</h3>
+
+<p>
+Blender • Maya
+</p>
+
+</div>
+
+
+
+
+
+<div class="box skill-card"
+onclick="openGallery('iot')">
+
+<h3>IoT</h3>
+
+<p>
+Arduino • Robotics • Drone
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="project">
+
+
+<h2>Featured Project</h2>
+
+
+
+<div class="projects">
+
+
+<div class="box">
+
+<h3>Neon Runner</h3>
+
+<p>
+3D game built with Unity
+and C# mechanics.
+</p>
+
+</div>
+
+
+
+<div class="box">
+
+<h3>Smart System</h3>
+
+<p>
+IoT automation using sensors.
+</p>
+
+</div>
+
+
+
+<div class="box">
+
+<h3>Mobile App</h3>
+
+<p>
+Modern Android application.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>
+Email : rajeendra21@gmail.com
+</p>
+<p>
+    Instagram : @rajeendra21
+</p>
+
+LinkedIn : linkedin.com/in/rajeendra21/
+</p>
+<p>
+Discord : rajeendra21
+</p>
+
+
+</section>
+
+
+
+
+
+<!-- Gallery -->
+
+
+<div id="gallery" class="gallery">
+
+
+<div class="gallery-box">
+
+
+<span onclick="closeGallery()">
+✕
+</span>
+
+
+<h2 id="gallery-title">
+Project
+</h2>
+
+
+
+<div class="images">
+
+
+<img id="img1">
+
+<img id="img2">
+
+<img id="img3">
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
